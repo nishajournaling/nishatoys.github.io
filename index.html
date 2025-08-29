@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nishstory Toys — Mainan Seru Anak</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script defer src="assets/js/main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-logo">🧸</span> Nishstory Toys</a>
+  <nav class="nav"><a href="index.html">Home</a><a href="produk.html">Produk</a><a href="about.html">About</a></nav>
+  <button id="openCart" class="cart-btn">🛒 <span id="cartCount">0</span></button>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-left">
+    <h1>Nishstory Toys</h1>
+    <p class="lead">Mainan edukatif & ceria untuk setiap senyum anak.</p>
+    <div class="cta"><a class="btn primary" href="produk.html">Lihat Produk</a><button class="btn outline" id="ctaCheckout">Checkout</button></div>
+  </div>
+  <div class="hero-right"><img src="assets/images/car.svg" alt="Mainan mobil" class="hero-art"></div>
+</section>
+<section class="best-seller">
+  <h2>Produk Terlaris</h2>
+  <div class="slider" id="slider"></div>
+  <div class="slider-controls"><button id="prev">‹</button><button id="next">›</button></div>
+  <p class="hint">Maksimal 5 item terlaris</p>
+</section>
+<section class="testimonials">
+  <h2>Testimoni Singkat</h2>
+  <div id="testiPreview" class="testi-preview"></div>
+  <a href="about.html#testimoni" class="view-more">Lihat semua testimoni</a>
+</section>
+</main>
+<footer class="site-footer"><div>Alamat: Jl. Dipenogoro 74, Bogor</div><div>© <span id="yr"></span> Nishstory Toys</div></footer>
+<aside id="cartDrawer" class="cart-drawer" aria-hidden="true"><div class="cart-header"><h3>Keranjang</h3><button id="closeCart">✕</button></div><div id="cartItems" class="cart-items"></div><div class="cart-footer"><div>Subtotal: <strong id="cartSubtotal">Rp0</strong></div><div class="cart-actions"><button id="clearCart" class="btn outline">Kosongkan</button><button id="checkoutBtn" class="btn primary">Checkout</button></div></div></aside>
+<div id="backdrop" class="backdrop" aria-hidden="true"></div>
+</body>
+</html>

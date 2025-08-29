@@ -1,0 +1,1 @@
+Nishstory Toys - 3 pages site ready for GitHub Pages. Edit phone number in assets/js/main.js for WA checkout.
